@@ -10,3 +10,7 @@ Some useful commands for git that are good to remember.
 |          | `git add -A` | Add all new and changed files to the staging area |
 | `commit` | `git commit -m "[LAB] Changed parameter F_CPU to 1MHz"` | Commit changes, i.e. record changes to the local repository
 | `push`   | `git push` | Push changes to remote repository |
+| `git fetch` | `git fetch` | Downloads new data from a remote repository to local repository but doesn't integrate into working files |
+| `git merge` | `git merge` | Approves merge changes with local repository |
+
+A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
