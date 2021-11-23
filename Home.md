@@ -5,6 +5,9 @@ Coming soon
 ## Other tutorials
 
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
+
+* [How to use a breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)
+
 * [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
 
 ## Useful online tools
