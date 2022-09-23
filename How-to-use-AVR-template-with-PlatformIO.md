@@ -6,13 +6,13 @@
 
 2. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+shift+X**, and then typing `PlatformIO` into the search bar. Press **Install** button on the result `PlatformIO IDE`.
 
-   ![Install PatformIO IDE](images/platformio_install.png)
+   ![Install PlatformIO IDE](images/platformio_install.png)
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed. After that, restart the Visual Studio Code.
 
 3. *Install Arduino framework:* Click on the PlatformIO icon in the left-hand margin, then in menu **PIO Home > Platforms > Embedded**. Type `AVR` as a platform's filter and select **Atmel AVR**. Click on the **Install** button.
 
-   ![Install PatformIO IDE](images/platformio_atmel.png)
+   ![Install Arduino framework](images/platformio_atmel.png)
 
 # Usage
 
@@ -22,7 +22,7 @@
 
 3. *Compile and upload the code:* The handy shortcuts for building and uploading the code is available on the blue footer taskbar. Hover over the icon to get its functionality. Firts, compile (build) the project and then upload it to Arduino Uno board. You can clean up generated files as well.
 
-   ![Install PatformIO IDE](images/platformio_footer.png)
+   ![Control icons](images/platformio_footer.png)
 
 #### Tested on operating systems
 
