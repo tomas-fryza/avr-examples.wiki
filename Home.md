@@ -1,6 +1,8 @@
 ## Arduino links and tutorials
 
-Coming soon
+* [Learning AVR-C videos](https://www.youtube.com/playlist?list=PLA6BB228B08B03EDD)
+
+* [ChilliChumps Beginners Guide to Automation](https://www.youtube.com/playlist?list=PLuNMHKjpHK56q8DmeFk1TjucQNN7MWpCo)
 
 ## Other tutorials
 
