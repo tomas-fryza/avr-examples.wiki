@@ -14,9 +14,9 @@ Coming soon
 
 ### Drawing
 
-[WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description. It comes with description language, rendering engine and the editor.
-
 [diagrams.net](https://app.diagrams.net/) is open source, online, desktop and container deployable diagramming software.
+
+[WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description. It comes with description language, rendering engine and the editor.
 
 [yEd Live](https://www.yworks.com/products/yed-live) editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
 
@@ -26,6 +26,8 @@ Coming soon
 
 [OSHWLab](https://oshwlab.com/) is the open source hardware platform based on EasyEDA. The purpose is to increase the learning and communication of hardware engineers and build a complete and systematic open source hardware platform.
 
+[JLCPCB](https://jlcpcb.com/) (JiaLiChuang (HongKong) Co., Limited), is the largest PCB prototype enterprise in China and a high-tech manufacturer specializing in quick PCB prototype and small-batch PCB production.
+
 ### LaTeX
 
 [Overleaf](https://www.overleaf.com/) is an online collaborative writing and publishing tool that makes the whole process of writing, editing and publishing scientific documents much quicker and easier. Overleaf provides the convenience of an easy-to-use LaTeX editor with real-time collaboration and the fully compiled output produced automatically in the background as you type.
@@ -34,7 +36,16 @@ Coming soon
 
 Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: create, integrate and download.
 
+### Math
+
+[Matcha](https://www.mathcha.io/) is an online WYSIWYG (What you see is what you get) mathematics editor, a fast way to write and share mathematics.
 
 ## Other tools and services
 
+[CodeBeautify](https://codebeautify.org/) is an online Code Beautifier and Code Formatter that allows you to beautify your source code. It also provides lots of tools that help to save developer's time. Use search to find more tools.
+
 [GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
+
+[Sturdy](https://getsturdy.com/) is an open-source version control platform that allows you to interact with your code at a higher abstraction level. This provides an ergonomic, real-time workflow for individuals and teams.
+
+[Mentimeter](https://www.mentimeter.com/) Easy-to-build presentations, interactive Polls, Quizzes, and Word Clouds mean more participation and less stress.
