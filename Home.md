@@ -10,6 +10,8 @@
 
 * [How to use a breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)
 
+* [Using EAGLE: Schematic](https://learn.sparkfun.com/tutorials/using-eagle-schematic/all)
+
 * [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
 
 ## Useful online tools
