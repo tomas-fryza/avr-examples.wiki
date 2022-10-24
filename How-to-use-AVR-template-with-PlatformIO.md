@@ -20,7 +20,7 @@
 
 2. *Code the application:* Copy/paste [blink example code](https://raw.githubusercontent.com/tomas-fryza/digital-electronics-2/master/examples/blink_arduino/main.c) from this repository to your `LAB1-BLINK_ARDUINO > src > main.cpp` file.
 
-   Rename source file main.cpp to main.c, ie change the extension to .c.
+   Rename source file `main.cpp` to `main.c`, ie change the extension to `.c`.
 
 3. *Compile and upload the code:* The handy shortcuts for building and uploading the code is available on the blue footer taskbar. Hover over the icon to get its functionality. Firts, compile (build) the project and then upload it to Arduino Uno board. You can clean up generated files as well.
 
