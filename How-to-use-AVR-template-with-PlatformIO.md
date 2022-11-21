@@ -22,7 +22,7 @@
 
    Rename source file `main.cpp` to `main.c`, ie change the extension to `.c`.
 
-3. *Compile and upload the code:* The handy shortcuts for building and uploading the code is available on the blue footer taskbar. Hover over the icon to get its functionality. Firts, compile (build) the project and then upload it to Arduino Uno board. You can clean up generated files as well.
+3. *Compile and upload the code:* The handy shortcuts for building and uploading the code is available on the blue footer taskbar. Hover over the icon to get its functionality. First, compile (build) the project and then upload it to Arduino Uno board. You can clean up generated files as well.
 
    ![Control icons](images/platformio_footer2.png)
 
