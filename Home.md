@@ -48,7 +48,7 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 
 ## Other tools and services
 
-[Gitpod](https://4geeks.com/lesson/how-to-use-gitpod) is a service that provides online virtual computers for coding.
+[Gitpod](https://www.gitpod.io/) is a service that provides online virtual computers for coding.
 
 [CodeBeautify](https://codebeautify.org/) is an online Code Beautifier and Code Formatter that allows you to beautify your source code. It also provides lots of tools that help to save developer's time. Use search to find more tools.
 
