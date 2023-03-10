@@ -15,7 +15,7 @@ Useful git commands to remember:
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
 
-![git](Images/git_basics.png)
+![git](images/git_basics.png)
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
