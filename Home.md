@@ -57,3 +57,7 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 [Sturdy](https://getsturdy.com/) is an open-source version control platform that allows you to interact with your code at a higher abstraction level. This provides an ergonomic, real-time workflow for individuals and teams.
 
 [Mentimeter](https://www.mentimeter.com/) Easy-to-build presentations, interactive Polls, Quizzes, and Word Clouds mean more participation and less stress.
+
+[list-of-70-AI-tools](https://github.com/boudribila/A-comprehensive-list-of-70-AI-tools)
+
+[A collection of portable online AI tools](https://www.media.io/)
