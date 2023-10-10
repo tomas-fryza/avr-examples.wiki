@@ -6,11 +6,15 @@
 
 ## Other tutorials
 
+* [Awesome Electronics](https://github.com/kitspace/awesome-electronics)
+
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
 
 * [How to use a breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)
 
 * [Using EAGLE: Schematic](https://learn.sparkfun.com/tutorials/using-eagle-schematic/all)
+
+* [Soldering is Easy Comic Book (PDF)](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
 
 * [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
 
