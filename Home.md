@@ -6,7 +6,7 @@
 
 ## Other tutorials
 
-* [Embedded Engineering Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap)
+* [Embedded Systems Engineering Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap)
 
 * [Awesome Electronics](https://github.com/kitspace/awesome-electronics)
 
