@@ -6,6 +6,8 @@
 
 ## Other tutorials
 
+* [Embedded Engineering Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap)
+
 * [Awesome Electronics](https://github.com/kitspace/awesome-electronics)
 
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
