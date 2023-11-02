@@ -76,8 +76,8 @@ Ubuntu 16.04, Xenial Xerus        | OK (2018-09-15)         | Office            
 
 ```bash
 # FYI: How to check OS version in Linux
-$ cat /etc/os-release
+cat /etc/os-release
 
 # Or by Neofetch
-$ neofetch
+neofetch
 ```
