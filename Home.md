@@ -1,5 +1,7 @@
 ## Arduino links and tutorials
 
+* Science Buddies. [How to Use an Arduino](https://www.youtube.com/playlist?list=PLlBVuTSjOrclb0iCMSRpS_H1lSrlSVeEm) videos
+
 * [Learning AVR-C videos](https://www.youtube.com/playlist?list=PLA6BB228B08B03EDD)
 
 * [ChilliChumps Beginners Guide to Automation](https://www.youtube.com/playlist?list=PLuNMHKjpHK56q8DmeFk1TjucQNN7MWpCo)
